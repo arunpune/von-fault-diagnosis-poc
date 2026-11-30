@@ -13,7 +13,7 @@
 #   docker build -f tools/manual-build/Dockerfile -t fdp-manual-build:local .
 # BuildKit reads the ignore list from `Dockerfile.dockerignore` next to this
 # file, which is a symlink to `.dockerignore` in the same directory.
-FROM python:3.14.7-slim-trixie@sha256:51dafde81dbdb6ebde285137a295cf18a47ca95234fe388a343719cb97305b3d
+FROM python:3.15.1-slim-trixie@sha256:533b0b2f9b5d46fd097091cf826f27902f1d6c3bca714b6dc74551356aa97a51
 
 COPY --from=ghcr.io/astral-sh/uv:0.12.17 /uv /uvx /bin/
 
